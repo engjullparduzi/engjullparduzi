@@ -5,7 +5,7 @@
 I focus on building clean, structured software using **C++**, **Python**, **SQL**, and web technologies, with a strong foundation in algorithms, data structures, and problem-solving.
 
 🌐 **Portfolio:** [engjullparduzi.github.io](https://engjullparduzi.github.io)  
-📧 **Email:** engjullparduzi531@gmail.com  
+📧 **Email:** engjell.parduzi@student.uni-pr.edu  
 📍 **Location:** Prishtinë, Kosovo
 
 ---
